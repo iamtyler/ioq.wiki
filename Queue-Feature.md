@@ -1,3 +1,7 @@
+# Functions
+
+* `associate (queue: &Queue, handle: Handle) -> bool`
+
 # Queue Struct
 The central structure of the crate. All events flow through this object.
 
@@ -6,7 +10,6 @@ The central structure of the crate. All events flow through this object.
 
 ## Methods
 * `new () -> Option<Queue>`
-* `associate (&self, handle: Handle) -> bool`
 * `dequeue (&self) -> Event`
 * `enqueue (&self, event: CustomEvent)`
 
