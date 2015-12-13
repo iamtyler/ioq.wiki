@@ -4,5 +4,5 @@
 * `fn dequeue (&self) -> Event`
 * `fn enqueue (&self, event: CustomEvent)`
 
-# Trait Implementations
+# Traits
 * `Drop`
