@@ -9,7 +9,7 @@ The central structure of the crate. All events flow through this object.
 * `handle: Handle`
 
 ## Methods
-* `new () -> Option<Queue>`
+* `new () -> Result<(), Queue>`
 * `dequeue (&self) -> Event`
 * `enqueue (&self, event: CustomEvent)`
 
