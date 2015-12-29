@@ -3,8 +3,8 @@ The features are listed in priority order.
 Feature                                               | Status
 ----------------------------------------------------- | -----------
 [[Queue|Queue Feature]]                               | Complete
-[[Network Basics|Network Basics Feature]]             | In Progress
-[[TCP IO|TCP IO Feature]]                             | Defined
+[[Network Basics|Network Basics Feature]]             | Complete
+[[TCP IO|TCP IO Feature]]                             | In Progress
 [[Async Traits|Async Traits Feature]]                 | Defined
 [[File IO|File IO Feature]]                           | Planned
 [[High-resolution Time|High-resolution Time Feature]] | Planned
